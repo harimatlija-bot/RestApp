@@ -1,0 +1,1 @@
+public enum Category {SALAD, MAINCOURSE, DESSERT, DRINK}
